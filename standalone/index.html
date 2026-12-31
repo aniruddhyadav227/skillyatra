@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f8f3">
+    <meta name="description" content="Learn practical skills with free courses and explore virtual project opportunities on SkillYatra.">
+    <title>SkillYatra — Learn. Build. Grow.</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="SkillYatra home">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span>SkillYatra</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#courses">Courses</a>
+        <a href="#internships">Internships</a>
+        <a href="#how">How it works</a>
+      </nav>
+      <a class="button button-small" href="#courses">Get started <span aria-hidden="true">→</span></a>
+    </header>
+
+    <main>
+      <section class="hero page-width" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow"><span aria-hidden="true">✧</span> Learn. Build. Get certified.</span>
+          <h1>Build real skills.<br><span>Shape your future.</span></h1>
+          <p>Learn practical skills through free courses, build real projects, and explore virtual internship opportunities.</p>
+          <div class="hero-buttons">
+            <a class="button" href="#courses">Explore courses <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="#internships">Browse internships</a>
+          </div>
+          <div class="social-proof">
+            <div class="avatars" aria-hidden="true"><span>AK</span><span>RM</span><span>SP</span></div>
+            <div><strong><span class="star">★</span> 4.9 learner rating</strong><small>A growing community of learners</small></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Learning progress illustration">
+          <div class="visual-orbit"></div>
+          <article class="progress-card">
+            <div class="progress-heading">
+              <div><small>MY LEARNING</small><h2>Frontend Basics</h2></div>
+              <span class="progress-badge">68%</span>
+            </div>
+            <div class="lesson done"><span class="lesson-icon">✓</span><span><b>HTML &amp; CSS</b><small>Completed</small></span></div>
+            <div class="lesson"><span class="lesson-icon">02</span><span><b>JavaScript Logic</b><small>8 of 12 lessons</small></span></div>
+            <div class="lesson"><span class="lesson-icon">03</span><span><b>React Fundamentals</b><small>Up next</small></span></div>
+          </article>
+          <div class="certificate"><span aria-hidden="true">🏅</span><span><b>Certificate earned!</b><small>Frontend Basics</small></span></div>
+        </div>
+      </section>
+
+      <section class="stats page-width" aria-label="Platform highlights">
+        <div><b>120+</b><span>Learning resources</span></div>
+        <div><b>45+</b><span>Project opportunities</span></div>
+        <div><b>100%</b><span>Free to get started</span></div>
+        <div><b>Learn</b><span>At your own pace</span></div>
+      </section>
+
+      <section class="section page-width" id="courses">
+        <div class="section-heading">
+          <div><span class="kicker">EXPLORE COURSES</span><h2>Popular learning paths</h2></div>
+          <a class="plain-link" href="#courses">Explore all <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="course-tools">
+          <div class="filters" role="group" aria-label="Filter courses by category">
+            <button class="filter active" data-filter="All" aria-pressed="true">All</button>
+            <button class="filter" data-filter="Development" aria-pressed="false">Development</button>
+            <button class="filter" data-filter="Design" aria-pressed="false">Design</button>
+            <button class="filter" data-filter="Data" aria-pressed="false">Data</button>
+          </div>
+          <label class="search"><span aria-hidden="true">⌕</span><input id="course-search" type="search" placeholder="Search courses" aria-label="Search courses"></label>
+        </div>
+        <div class="course-grid" id="course-grid">
+          <article class="course-card" data-category="Development" data-search="web development">
+            <div class="course-art art-purple"><span class="art-symbol">&lt;/&gt;</span><span class="art-tag">DEVELOPMENT</span></div>
+            <div class="course-content"><div class="course-meta"><span>◷ &nbsp;6 weeks</span><span>Beginner</span></div><h3>Web Development</h3><p>Build responsive websites from the ground up.</p><a class="course-link" href="#how">Start learning <span>→</span></a></div>
+          </article>
+          <article class="course-card" data-category="Design" data-search="ui ux design">
+            <div class="course-art art-orange"><span class="art-symbol">◈</span><span class="art-tag">DESIGN</span></div>
+            <div class="course-content"><div class="course-meta"><span>◷ &nbsp;4 weeks</span><span>Beginner</span></div><h3>UI/UX Design</h3><p>Learn user-centered design and prototyping.</p><a class="course-link" href="#how">Start learning <span>→</span></a></div>
+          </article>
+          <article class="course-card" data-category="Data" data-search="data analytics">
+            <div class="course-art art-green"><span class="art-symbol">▥</span><span class="art-tag">DATA</span></div>
+            <div class="course-content"><div class="course-meta"><span>◷ &nbsp;8 weeks</span><span>Intermediate</span></div><h3>Data Analytics</h3><p>Turn real-world data into useful insights.</p><a class="course-link" href="#how">Start learning <span>→</span></a></div>
+          </article>
+          <p class="empty-state" id="empty-state" hidden>No matching courses. Try another search or category.</p>
+        </div>
+      </section>
+
+      <section class="internships" id="internships">
+        <div class="internship-inner page-width">
+          <div class="internship-copy">
+            <span class="kicker">VIRTUAL PROJECTS</span>
+            <h2>Turn knowledge into real experience</h2>
+            <p>Practice with guided project simulations, build your portfolio, and get feedback as you learn.</p>
+            <div class="benefits">
+              <div><span>▣</span><p><b>Practical projects</b><small>Build skills by doing real-world style tasks</small></p></div>
+              <div><span>◎</span><p><b>Portfolio-ready work</b><small>Showcase what you create to others</small></p></div>
+              <div><span>✓</span><p><b>Clear completion criteria</b><small>Know what you need to finish each project</small></p></div>
+            </div>
+          </div>
+          <div class="opportunity-list">
+            <article class="opportunity">
+              <span class="company-mark">N</span>
+              <div><h3>Frontend Project</h3><p>Nova Labs · Virtual</p><span class="tag">8 weeks</span> <span class="tag">Beginner friendly</span></div>
+              <button class="open-opportunity" data-role="Frontend Project" data-company="Nova Labs" aria-label="View Frontend Project">→</button>
+            </article>
+            <article class="opportunity">
+              <span class="company-mark company-orange">G</span>
+              <div><h3>Digital Marketing Project</h3><p>Growbridge · Virtual</p><span class="tag">6 weeks</span> <span class="tag">Portfolio project</span></div>
+              <button class="open-opportunity" data-role="Digital Marketing Project" data-company="Growbridge" aria-label="View Digital Marketing Project">→</button>
+            </article>
+            <a class="plain-link opportunity-link" href="#how">See how projects work <span>→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section how-section page-width" id="how">
+        <div class="center-heading"><span class="kicker">HOW IT WORKS</span><h2>Take your next step, one at a time</h2></div>
+        <div class="steps">
+          <article><span class="step-number">01</span><span class="step-icon">⌂</span><h3>Choose a course</h3><p>Pick a free learning path that fits your goals.</p></article>
+          <article><span class="step-number">02</span><span class="step-icon">⌘</span><h3>Practice your skills</h3><p>Try guided exercises and build practical projects.</p></article>
+          <article><span class="step-number">03</span><span class="step-icon">✧</span><h3>Show what you know</h3><p>Share your work and keep growing your skills.</p></article>
+        </div>
+      </section>
+
+      <section class="cta page-width">
+        <div><span>YOUR NEXT CHAPTER STARTS HERE</span><h2>Ready to learn something valuable?</h2></div>
+        <a class="button button-light" href="#courses">Start learning for free <span>→</span></a>
+      </section>
+    </main>
+
+    <footer class="footer page-width">
+      <a class="brand" href="#home"><span class="brand-icon" aria-hidden="true">✦</span><span>SkillYatra</span></a>
+      <span>Learn freely. Grow confidently.</span>
+      <span>Demo project · 2026</span>
+    </footer>
+
+    <dialog class="dialog" id="application-dialog">
+      <button class="dialog-close" aria-label="Close dialog">×</button>
+      <span class="company-mark dialog-mark" id="dialog-mark">N</span>
+      <span class="kicker">VIRTUAL PROJECT</span>
+      <h2 id="dialog-role">Frontend Project</h2>
+      <p class="dialog-company" id="dialog-company">Nova Labs</p>
+      <p class="dialog-description">Explore a guided, project-based learning opportunity. Review its requirements and build portfolio experience at your own pace.</p>
+      <div class="dialog-tags"><span class="tag">Project-based</span><span class="tag">Virtual</span><span class="tag">Free to explore</span></div>
+      <button class="button dialog-apply" id="apply-button">Save this opportunity <span>→</span></button>
+      <p class="application-message" id="application-message" role="status" hidden>Saved in this browser for your session.</p>
+      <p class="demo-note">Demo listing — not an official internship offer.</p>
+    </dialog>
+  </body>
+</html>
